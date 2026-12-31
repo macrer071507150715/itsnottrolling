@@ -8,3 +8,5 @@ A Simple C program for Windows - It'sn't tlorrin!!
 만든이 블로그는 https://blog.naver.com/macrer0715이니 여기서 잡다한 것들 가끔 감상해 보십쇼. ~~뻘글이랑 나중에 흑역사 될만한게 대부분인게 문제이긴 합니다.~~
 
 ## 디버깅, 코드 분석을 원하시는 분들은 exe 프로그램뿐 아니라 *.c 소스코드까지 다운로드받으시길 권장합니다!
+
+주의사항은 https://blog.naver.com/macrer0715/224538074293에서 확인해 주세요.
